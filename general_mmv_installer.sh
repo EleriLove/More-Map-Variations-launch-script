@@ -1,3 +1,4 @@
+#!/bin/bash
 if sudo -n true 2>/dev/null; then
     echo "Sudo requires a password. Please set one with: passwd"
     exit 1
@@ -23,8 +24,9 @@ unzip "${1}/DAYBREAK.zip" -d "${1}"
 rm -rf DAYBREAK*
 echo "mod installed"
 echo "launcer installed, enjoy your game"
-launch=$(find ~ -n "launch_nightreign.sh" 2>/dev/null)
-printf '%s %s\n' "${launch}" "${1}" > DAYBREAK.sh
+launch=$(find ~ -name "launch_nightreign.sh" 2>/dev/null)
+printf '\n' "#!/bin/bash"> DAYBREAK.sh
+printf '%s %s\n' "${launch}" "${1}" >> DAYBREAK.sh
 chmod +x DAYBREAK.sh
 if grep -q '^ID=steamos$' /etc/os-release; then
     sudo -n steamos-readonly enable

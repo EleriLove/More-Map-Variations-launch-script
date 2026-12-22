@@ -1,3 +1,4 @@
+#!/bin/bash
 export WINEDLLOVERRIDES="msvcp140,msvcp140_1,vcruntime140,vcruntime140_1,concrt140=b"
 ${HOME}/.local/bin/me3 launch \
       --native "${1}dll/ServerRedirector/cl_server_redirector.dll" \
