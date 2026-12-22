@@ -14,12 +14,6 @@ anywhere in the terminal, this will download all scripts required for installing
 
 once you have that downloaded use the ``cd More-Map-Variations-launch-script`` command in order to go into the install directory
 
-once you're in there simply type ``./general_mmv_installer.sh <path to install directory>`` 
-remember to replace ``<path to install directory>`` with the location of your folder you created earlier.
-if everything worked you should be able to move to the install location in gui and see a mod folder along with a launch_nightreign.sh file, 
+a once you're in there simply type ``./general_mmv_installer.sh <path to install directory>`` remember to replace <path to install directory> with the location of your folder you created earlier. if everything worked you should be able to move to the install location in gui and see a mod folder along with a DAYBREAK.sh in it.
 
-if you do, then the script worked! You can add this file to steam and place the <path to install directory> in the launch options it should work. 
-
-
-in order to launch the mod you must run the launch_nightreign.sh file passing the install location as a startup option, to do this in steam you can simply put the launch location in the launch options. this needs to be the full location of the folder that houses the "mod" folder, that being the folder named mod and must finish with a / at the end, else it will not work. 
- 
+double clicking on DAYBREAK.sh should launch the game. if it doesn't, try launching it via the terminal
