@@ -26,8 +26,8 @@ mkdir -p "${path}" || {
 }
 git clone --depth 1 "https://github.com/Daybreak-Team/MMV-Launcher.git" "${path}"
 cd "${path}"
-cat  "${path}/"*.zip* > "${path}/DAYBREAK.zip"
-unzip "${path}/DAYBREAK.zip" -d "${path}"
+cat  "${path}"*.zip* > "${path}DAYBREAK.zip"
+unzip "${path}DAYBREAK.zip" -d "${path}"
 rm -rf DAYBREAK*
 echo "mod installed"
 echo "launcer installed, enjoy your game"
