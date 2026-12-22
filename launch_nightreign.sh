@@ -4,6 +4,7 @@ ${HOME}/.local/bin/me3 launch \
       --native "${1}dll/ServerRedirector/cl_server_redirector.dll" \
       --native "${1}dll/custom_drop_fxrs.dll" \
       --native "${1}dll/unlock_wwise_states_nr.dll" \
+      --native "${1}tools/ChanceSetter.dll" \
       --package "${1}mod" \
       -g nightreign \
       --savefile "NR0000.db2" \
