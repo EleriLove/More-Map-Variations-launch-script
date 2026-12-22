@@ -17,7 +17,7 @@ mkdir -p "${1}" || {
    echo "mkdir failed"
    exit 1
 }
-git clone "https://github.com/Daybreak-Team/MMV-Launcher.git" "${1}"
+git clone --depth 1 "https://github.com/Daybreak-Team/MMV-Launcher.git" "${1}"
 cd "${1}"
 cat  "${1}/"*.zip* > "${1}/DAYBREAK.zip"
 unzip "${1}/DAYBREAK.zip" -d "${1}"
