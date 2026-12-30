@@ -37,5 +37,5 @@ chmod +x DAYBREAK.sh
 if grep -q '^ID=steamos$' /etc/os-release; then
     sudo -n steamos-readonly enable
 fi
-exit 1
+exit 0
 
