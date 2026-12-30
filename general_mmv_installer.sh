@@ -33,7 +33,7 @@ echo "mod installed"
 echo "launcer installed, enjoy your game"
 launch=$(find ~ -name "launch_nightreign.sh" 2>/dev/null)
 printf '%s\n' "#!/bin/bash"> DAYBREAK.sh
-printf '%s %s\n' "${launch}" "${path}" >> DAYBREAK.sh
+printf '%s %s\n' "${launch}" "$(dirname "$(realpath "$0")")/launch_nightreign.sh" >> DAYBREAK.sh
 chmod +x DAYBREAK.sh
 if grep -q '^ID=steamos$' /etc/os-release; then
     sudo -n steamos-readonly enable
