@@ -17,3 +17,5 @@ once you have that downloaded use the ``cd More-Map-Variations-launch-script`` c
 a once you're in there simply type ``./general_mmv_installer.sh <path to install directory>`` remember to replace <path to install directory> with the location of your folder you created earlier. if everything worked you should be able to move to the install location in gui and see a mod folder along with a DAYBREAK.sh in it.
 
 double clicking on DAYBREAK.sh should launch the game. if it doesn't, try launching it via the terminal
+adding this file will allow allow you to launch it from steam or from gaming mode on steamdeck
+
