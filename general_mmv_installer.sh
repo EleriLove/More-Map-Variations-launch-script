@@ -1,5 +1,6 @@
 #!/bin/bash
 path="$1"
+sh_dir="$(dirname "$(realpath "$0")")"
 if [[ "$path" == */ ]]; then
    echo "good bean!"
 else
@@ -32,7 +33,7 @@ rm -rf DAYBREAK*
 echo "mod installed"
 echo "launcer installed, enjoy your game"
 printf '%s\n' "#!/bin/bash"> DAYBREAK.sh
-printf '%s %s\n' "$(dirname "$(realpath "$0")")/launch_nightreign.sh" "$path" >> DAYBREAK.sh
+printf '%s %s\n' "$sh_dir/launch_nightreign.sh" "$path" >> "${sh_dir}/DAYBREAK.sh"
 chmod +x DAYBREAK.sh
 if grep -q '^ID=steamos$' /etc/os-release; then
     sudo -n steamos-readonly enable
